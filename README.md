@@ -1,53 +1,36 @@
-> Edited for use in IDX on 07/09/12
+# 📱 Zik Calculator
 
-# Welcome to your Expo app 👋
+A simple and fully responsive **calculator app** built with **React Native** and **Expo**.  
+This app replicates the look and feel of the iOS calculator, works on all iPhone sizes, Android devices, and the web (via Expo Web).  
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+---
 
-## Get started
+## 🚀 Features
+- Basic arithmetic operations: **Addition, Subtraction, Multiplication, Division**
+- Extra functions: **Clear (C), Percentage (%), Plus/Minus toggle (+/-), Decimal (.)**
+- Operator highlighting for better UX
+- Responsive layout across **all iPhone & Android screen sizes**
+- **Web support** using Expo Web
+- Native-like experience (buttons fixed to bottom, non-scrollable screen)
 
-#### Android
+---
 
-Android previews are defined as a `workspace.onStart` hook and started as a vscode task when the workspace is opened/started.
+## 🖼️ Screenshots
+Screenshots of the app can be found inside the **`assets/screenshot` folder**.
 
-Note, if you can't find the task, either:
-- Rebuild the environment (using command palette: `IDX: Rebuild Environment`), or
-- Run `npm run android -- --tunnel` command manually run android and see the output in your terminal. The device should pick up this new command and switch to start displaying the output from it.
+---
 
-In the output of this command/task, you'll find options to open the app in a
+## 📦 Installation
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/Bigzik9/zik-calculator.git
+   cd zik-calculator
+2. Install dependencies:
 
-You'll also find options to open the app's developer menu, reload the app, and more.
+ npm install
 
-#### Web
 
-Web previews will be started and managred automatically. Use the toolbar to manually refresh.
+3. Start the Expo development server:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+npx expo start
